@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADITI'S CALCULATOR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section> 
+    <div class="back">
+      <input placeholder="type here.." id="display" readonly class="takeinput" >
+      <div class="rows">
+        <div class="row1">
+          <div onclick="backspace()" class="button button1"><p class="values">⌫</p></div>
+          <!-- <div class="button button2"><p class="values">-></p></div> -->
+          <!-- <div class="button button3"><p class="values">OFF</p></div> -->
+          <div  onclick="clearAll()" class="button button4"><p  class="values">AC</p></div>
+        </div>
+        <div class="row2">
+          <div  onclick="appendValue('1')" class="button button5"><p class="values">1</p></div>
+          <div onclick="appendValue('2')" class="button button6"><p class="values">2</p></div>
+          <div onclick="appendValue('3')" class="button button7"><p class="values">3</p></div>
+          <div onclick="appendValue('/')" class="button button8"><p class="values">/</p></div>
+        </div>
+        <div class="row3">
+          <div onclick="appendValue('4')" class="button button9"><p class="values">4</p></div>
+          <div onclick="appendValue('5')" class="button button10"><p class="values">5</p></div>
+          <div onclick="appendValue('6')" class="button button11"><p class="values">6</p></div>
+          <div onclick="appendValue('*')" class="button button12"><p class="values">*</p></div>
+        </div>
+        <div class="row4">
+          <div onclick="appendValue('7')" class="button button13"><p class="values">7</p></div>
+          <div onclick="appendValue('8')" class="button button14"><p class="values">8</p></div>
+          <div onclick="appendValue('9')"class="button button15"><p class="values">9</p></div>
+          <div onclick="appendValue('-')" class="button button16"><p class="values">-</p></div>
+        </div>
+        <div class="row5">
+          <div onclick="appendValue('0')" class="button button17"><p class="values">0</p></div>
+          <div onclick="appendValue('.')"class="button button18"><p class="values">.</p></div>
+          <div onclick="calculate()" class="button button19"><p class="values">=</p></div>
+          <div onclick="appendValue('+')" class="button button20"><p class="values">+</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="first.js"></script>
+</body>
+</html>
